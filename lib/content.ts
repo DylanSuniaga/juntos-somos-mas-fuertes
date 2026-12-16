@@ -49,9 +49,9 @@ export const links = {
   galaIsLive: GALA_LANDING_URL !== null,
   volunteer:
     "https://docs.google.com/forms/d/e/1FAIpQLSdnWbqsHkAq1WAqDshYuHDV0PSCoc2-YW6Y-LJxYXXYSPaSIQ/viewform",
-  /** Gala venue on Google Maps (Martin's Event Center, Inglewood). */
+  /** Gala venue on Google Maps (Glenoaks Ballroom, Glendale). */
   venueMap:
-    "https://www.google.com/maps/search/?api=1&query=Martin%27s+Event+Center+3215+W+Manchester+Blvd+Inglewood+CA+90305",
+    "https://www.google.com/maps/search/?api=1&query=Glenoaks+Ballroom+1320+W+Glenoaks+Blvd+Glendale+CA+91201",
 };
 
 export const content = {
@@ -320,19 +320,19 @@ export const content = {
         },
       },
     ],
-    /** Next gala — date, time and venue (from Karen, 2026-11-17). */
+    /** Next gala — date and venue updated by the foundation 2026-12-16. */
     event: {
       name: {
         es: "Gala de Reconocimiento MÍA Mujer Influencia Actual · California 2027",
         en: "MÍA Mujer Influencia Actual Recognition Gala · California 2027",
       },
       dateLabel: { es: "Fecha", en: "Date" },
-      date: { es: "Jueves 28 de enero de 2027", en: "Thursday, January 28, 2027" },
+      date: { es: "Jueves 25 de febrero de 2027", en: "Thursday, February 25, 2027" },
       timeLabel: { es: "Hora", en: "Time" },
       time: { es: "6:30 p. m. – 10:00 p. m.", en: "6:30 PM – 10:00 PM" },
       venueLabel: { es: "Lugar", en: "Venue" },
-      venue: "Martin's Event Center",
-      address: "3215 W Manchester Blvd, Inglewood, CA 90305",
+      venue: "Glenoaks Ballroom",
+      address: "1320 W. Glenoaks Blvd., Glendale, CA 91201",
       mapCta: { es: "Ver en el mapa", en: "View on map" },
     },
     /**
@@ -344,9 +344,9 @@ export const content = {
       title: { es: "Próximas Galas", en: "Upcoming Galas" },
       items: [
         {
-          date: { es: "28 de enero, 2027", en: "January 28, 2027" },
+          date: { es: "25 de febrero, 2027", en: "February 25, 2027" },
           name: { es: "Gala de Reconocimiento MÍA · California", en: "MÍA Recognition Gala · California" },
-          place: "Martin's Event Center · Inglewood, CA",
+          place: "Glenoaks Ballroom · Glendale, CA",
         },
         {
           date: { es: "Febrero 2027", en: "February 2027" },
@@ -510,7 +510,7 @@ export const content = {
       en: "Tell us who you are, what you do, and the impact of your work.",
     },
     galas: [
-      { es: "California — enero 2027", en: "California — January 2027" },
+      { es: "California — febrero 2027", en: "California — February 2027" },
       { es: "Canadá — abril 2027", en: "Canada — April 2027" },
       { es: "Miami — mayo 2027", en: "Miami — May 2027" },
       { es: "Guatemala — julio 2027", en: "Guatemala — July 2027" },
